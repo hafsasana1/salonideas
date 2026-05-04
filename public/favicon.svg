@@ -1,0 +1,27 @@
+<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <linearGradient id="accentGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+  </defs>
+
+  <circle cx="32" cy="32" r="30" fill="url(#bgGrad)" />
+
+  <g transform="rotate(-20, 32, 32)">
+    <path d="M20 18 L44 40" stroke="white" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M20 40 L44 18" stroke="white" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="32" cy="29" r="3" fill="url(#accentGold)" />
+    <circle cx="32" cy="29" r="1.2" fill="white" />
+    <circle cx="19" cy="17" r="5.5" stroke="white" stroke-width="2.5" fill="none" />
+    <circle cx="19" cy="41" r="5.5" stroke="white" stroke-width="2.5" fill="none" />
+    <circle cx="45" cy="41" r="2" fill="url(#accentGold)" />
+    <circle cx="45" cy="17" r="2" fill="url(#accentGold)" />
+  </g>
+
+  <path d="M50 10 L51.2 13.5 L55 14.5 L51.2 15.5 L50 19 L48.8 15.5 L45 14.5 L48.8 13.5 Z" fill="url(#accentGold)" />
+</svg>
